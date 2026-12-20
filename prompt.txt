@@ -1,0 +1,1 @@
+Build entry 1 for the make.fun bounty "First-to-Pass Even-Square Sum": a Python 3.13 program that reads the single /input/<id>.in file (or MAKEFUN_INPUT_DIR), sums the squares of the even integers only, and writes the result to /output/<id>.out (or MAKEFUN_OUTPUT_DIR), fast enough for 500,000 integers of up to 1,000 digits within the time limit.
